@@ -1,5 +1,3 @@
-
-```markdown
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6F293C,50:A36A53,100:D8B9A1&height=170&section=header&text=VICTORIA%20NOGUEIRA&fontSize=35&fontColor=FFF8F0&fontAlignY=38&animation=fadeIn"/>
