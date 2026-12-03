@@ -7,7 +7,6 @@
 
 <i>Technology, creativity & a little bit of everything.</i>
 
-<br><br>
 
 [![Portfolio](https://img.shields.io/badge/✦_Portfolio-6F293C?style=for-the-badge&logoColor=white)](https://victoriamnx.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-A36A53?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victoriamnx/)
